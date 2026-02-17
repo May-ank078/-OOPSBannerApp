@@ -1,0 +1,20 @@
+### VS Code ###
+.vscode/
+# compiled class file
+*.class
+*.jar
+*.log
+
+#Other file extension[B[D[D[D[D[D[D[D[D[D[E[C[C[C[C[C[clusions
+.DS_Store 
+*.iml
+
+#Build Folders Exclusion
+.idea/
+taget/
+target/[D[D[D[D[D[D[D[D[D[A[A[C[B[Cr[A[B[C[C[A[C[C[C[C[C
+bin/
+out/
+build/
+dist/
+
